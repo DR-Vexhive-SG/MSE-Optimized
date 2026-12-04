@@ -161,8 +161,9 @@ supported `pytest` path, so scratch-script drift is visible instead of hidden.
 
 ## License
 
-GNU General Public License v3.0 — see [LICENSE](LICENSE). Credit the original author, disclose the source of
-modified versions, and license modifications under GPLv3.
+GNU General Public License v3.0 — see [LICENSE](LICENSE), whose header names the holder: **Copyright (C)
+2026 Vexhive**. If you distribute a modified version, disclose its source and license it under GPLv3 as well; a
+private build or a fork that is never distributed does not need to publish anything.
 
 ## Citation
 
