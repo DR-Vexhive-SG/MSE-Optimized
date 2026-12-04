@@ -1,7 +1,11 @@
-```
-# Compressed files
+# Compressed pattern databases
 *.gz
 
-# Test result data files
+# Recorded test result data files
 data/test_results/
-```
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/

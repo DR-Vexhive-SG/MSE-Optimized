@@ -1,0 +1,5 @@
+# Runtime dependencies of src/python and tests/, as imported today.
+# Versions are lower bounds: verified on Python 3.14 with torch 2.9.1.
+torch>=2.3
+numpy>=1.26
+pandas>=2.1
