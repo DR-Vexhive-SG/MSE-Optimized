@@ -1,5 +1,6 @@
 # MSE-Optimized
 
+[![CI](https://github.com/DR-Vexhive-SG/MSE-Optimized/actions/workflows/ci.yml/badge.svg)](https://github.com/DR-Vexhive-SG/MSE-Optimized/actions/workflows/ci.yml)
 ![License: GPL v3](https://img.shields.io/badge/license-GPLv3-blue)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Status](https://img.shields.io/badge/status-research%20prototype-orange)
