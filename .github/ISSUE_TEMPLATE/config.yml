@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Commercial support and licensing
+    url: https://github.com/DR-Vexhive-SG/DR-Vexhive-SG#soporte-para-empresas
+    about: Portability, packaging and paid support; the issue tracker is for reproducible bugs.

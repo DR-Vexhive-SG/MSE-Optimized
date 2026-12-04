@@ -1,5 +1,9 @@
 # MSE-Optimized
 
+![License: GPL v3](https://img.shields.io/badge/license-GPLv3-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![Status](https://img.shields.io/badge/status-research%20prototype-orange)
+
 **Multi-agent Stochastic Engine** — a research framework for regime-aware trading agents built from
 reinforcement learning, variational meta-learning, Hinton's Forward-Forward algorithm and an explicit axiom
 system (A1–A16).
@@ -8,7 +12,7 @@ system (A1–A16).
 > invariants, not a trading product, a strategy or a signal service. Nothing here is a profitability claim:
 > the market files are samples and the recorded sessions are small, fixed-order replays.
 
-## The problem
+## Why MSE-Optimized?
 
 A trading agent that learns from price bars fails in a specific way: it overfits the regime it was trained
 in. A breakout pattern that pays in a trending market destroys capital in a lateral one, and the loss shows
@@ -151,8 +155,9 @@ Known limits:
 
 ## Contributing
 
-Contributions are welcome under the GPLv3: improvements stay open. Fork, branch, commit and open a pull
-request.
+Contributions are welcome under the GPLv3: improvements stay open. Read [CONTRIBUTING.md](CONTRIBUTING.md)
+first, then open a bug with the issue template — it asks for the exact command and for whether you used the
+supported `pytest` path, so scratch-script drift is visible instead of hidden.
 
 ## License
 
